@@ -1,0 +1,9 @@
+{
+  "name": "HomeoHeal AI",
+  "description": "An intelligent homeopathy assistant that suggests remedies based on symptoms, identifies medicines from images, finds local shops, and features an AI-powered medicine label editor.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
